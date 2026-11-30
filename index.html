@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe3eb">
+<title>Para Mi Princesa ❤️</title>
+<style>
+:root{--pink:#ffe3eb;--rose:#f5a9bd;--red:#a51f42;--deep:#68152e;--cream:#fff9f7;--ink:#532638}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+button{font:inherit;cursor:pointer}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 18px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 15%,#fff 0 5%,transparent 30%),linear-gradient(145deg,#ffe8ef,#f8b7c9 58%,#f9d8df)}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#ffffff80;font-size:clamp(100px,22vw,240px);transform:rotate(-15deg)}.hero:before{left:-35px;top:5%}.hero:after{right:-30px;bottom:0;transform:rotate(15deg)}
+.hero-inner{position:relative;z-index:1;max-width:720px}.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:12px Arial,sans-serif;color:var(--red)}h1{font-size:clamp(48px,10vw,90px);line-height:.98;color:var(--deep);margin:18px 0}.subtitle{font-size:clamp(18px,4vw,23px);line-height:1.5}.pill{border:0;background:var(--red);color:white;padding:14px 25px;border-radius:999px;margin-top:22px;box-shadow:0 8px 22px #8d1b3d30}.pill:hover{transform:translateY(-2px)}
+section{padding:76px 20px;max-width:1000px;margin:auto}.section-title{text-align:center;font-size:clamp(32px,6vw,48px);color:var(--deep);margin:0 0 14px}.intro{text-align:center;line-height:1.7;max-width:650px;margin:0 auto 35px}.envelope-wrap{display:grid;place-items:center;min-height:240px}.envelope{border:0;background:transparent;position:relative;width:min(310px,85vw);height:190px;filter:drop-shadow(0 12px 16px #7d294322)}.env-body{position:absolute;inset:30px 0 0;background:#e985a3;border-radius:8px}.env-flap{position:absolute;top:30px;left:0;width:0;height:0;border-left:155px solid transparent;border-right:155px solid transparent;border-top:105px solid #d95d82;transform-origin:top;transition:transform .7s;z-index:3}.env-heart{position:absolute;z-index:4;top:75px;left:calc(50% - 18px);font-size:38px;color:white}.letter{display:none;background:white;max-width:700px;margin:24px auto 0;padding:clamp(24px,6vw,48px);border:1px solid #f5c4d1;border-radius:18px;box-shadow:0 12px 40px #8d1b3d12;line-height:1.9;white-space:pre-line}.letter.show{display:block;animation:rise .7s}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.counter{background:linear-gradient(135deg,#a51f42,#68152e);color:white;border-radius:24px;padding:34px 20px;text-align:center}.counter h2{font-size:clamp(28px,5vw,42px);margin:0 0 10px}.digits{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}.digit{background:#ffffff18;border:1px solid #ffffff35;border-radius:14px;padding:15px 18px;min-width:90px}.digit strong{display:block;font: bold 34px Arial,sans-serif}.digit span{font:12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo{min-height:220px;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#f8c4d2,#fce9ed);display:grid;place-items:center;text-align:center;padding:12px;color:#8b3450;border:1px solid #f2c2d0}.photo img{width:100%;height:100%;object-fit:cover;display:block}.photo small{font:13px Arial,sans-serif;line-height:1.5}.reasons{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.reason{background:#fff;border:1px solid #f3cbd5;border-radius:16px;padding:20px;text-align:center;line-height:1.6}.reason b{display:block;font-size:25px;color:#c34c70;margin-bottom:7px}
+.music{text-align:center;background:#fff0f4;border-radius:22px;padding:30px}.music p{line-height:1.6}.music audio{width:min(100%,420px)}.final{background:#ffe3eb;text-align:center;padding:70px 20px}.final h2{font-size:clamp(34px,7vw,55px);color:var(--deep)}footer{text-align:center;padding:22px;color:#986174;font:12px Arial,sans-serif}
+.heart{position:fixed;bottom:-30px;pointer-events:none;z-index:9;animation:float 5s linear forwards;color:#cf4770}@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:650px){.gallery{grid-template-columns:1fr 1fr}.photo{min-height:155px}.reasons{grid-template-columns:1fr}section{padding:58px 18px}.env-flap{border-left-width:43vw;border-right-width:43vw}}
+
+.upload-row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0}
+.upload-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#a51f42;color:white;border:0;border-radius:999px;padding:13px 20px;font:15px Arial,sans-serif;cursor:pointer;box-shadow:0 6px 16px #8d1b3d22}
+.upload-btn .plus{font-size:24px;line-height:16px}.upload-input{display:none}
+.upload-note{font:13px/1.6 Arial,sans-serif;color:#8d5266;text-align:center;max-width:650px;margin:10px auto}
+.timeline{max-width:680px;margin:28px auto;position:relative}
+.timeline-item{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid #f3cbd5;border-radius:16px;padding:18px;margin:12px 0}
+.timeline-date{font:bold 18px Arial,sans-serif;color:#a51f42}
+.miss-box{background:#fff0f4;border:1px solid #f2c2d0;border-radius:22px;padding:28px;text-align:center}
+.user-photo{position:relative;min-height:150px;border-radius:16px;overflow:hidden;background:#f9d8e1;border:1px solid #efc0ce}
+.user-photo img{width:100%;height:100%;min-height:150px;object-fit:cover;display:block}
+@media(max-width:520px){.timeline-item{grid-template-columns:1fr;gap:6px}}
+
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">Un pequeño regalo hecho con amor</div>
+  <h1>Para Mi<br>Princesa</h1>
+  <p class="subtitle">Porque hay personas que hacen que la vida sea más bonita.<br>Y para mí, esa persona eres tú. ❤️</p>
+  <button class="pill" onclick="document.querySelector('#carta').scrollIntoView({behavior:'smooth'})">Descubre tu sorpresa ↓</button>
+ </div>
+</header>
+
+<section id="carta">
+ <h2 class="section-title">Una carta para ti 💌</h2>
+ <p class="intro">Preparé esto pensando en ti. Toca el sobre para abrir tu carta.</p>
+ <div class="envelope-wrap">
+  <button class="envelope" id="openLetter" aria-label="Abrir la carta">
+   <span class="env-body"></span><span class="env-flap" id="flap"></span><span class="env-heart">♥</span>
+  </button>
+ </div>
+ <article class="letter" id="letter">
+  Mi Princesa:
+
+  A veces pienso en todo lo que hemos vivido y me doy cuenta de lo importante que eres para mí. Desde que empezamos a hablar por Instagram, sin saber todo lo que vendría después, hasta ese viaje a la playa que guardo con tanto cariño, hemos ido construyendo una historia que quiero seguir viviendo contigo.
+
+  Amo cuando hacemos estupideces juntos, cuando nos reímos por cualquier cosa y cuando simplemente podemos ser nosotros mismos. Esos momentos, aunque parezcan pequeños, son de mis favoritos.
+
+  Quiero que sepas que has sido la persona que me ha ayudado a seguir adelante y que valoro muchísimo tenerte a mi lado. No quiero que seamos perfectos; quiero que sigamos juntos, que nos apoyemos, que conversemos y que nos ayudemos incluso cuando las cosas se pongan difíciles.
+
+  Gracias por llegar a mi vida, por cada recuerdo y por todos los que todavía nos faltan. Ojalá sigamos eligiéndonos y creciendo juntos.
+
+  Feliz Navidad, mi amor. Esta página es una pequeña parte de todo lo que siento por ti. Te amo, Mi Princesa.
+
+  Con todo mi amor,
+  tu nene ❤️
+ </article>
+</section>
+
+<section>
+ <div class="counter">
+  <h2>Nuestra historia empezó hace…</h2>
+  <p>02 de mayo de 2025 · y cada día contigo cuenta ❤️</p>
+  <div class="digits">
+   <div class="digit"><strong id="days">—</strong><span>Días</span></div>
+   <div class="digit"><strong id="hours">—</strong><span>Horas</span></div>
+   <div class="digit"><strong id="minutes">—</strong><span>Minutos</span></div>
+   <div class="digit"><strong id="seconds">—</strong><span>Segundos</span></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <h2 class="section-title">Nuestros recuerdos 📸</h2>
+ <p class="intro">Cada foto guarda un pedacito de nuestra historia. Reemplaza estos espacios por tus fotos favoritas.</p>
+ <div class="gallery">
+  <div class="photo"><img src="foto1.jpg" alt="Nuestro recuerdo de las manos"></div>
+  <div class="photo"><img src="foto2.jpg" alt="Un beso frente al espejo"></div>
+  <div class="photo"><img src="foto3.jpg" alt="Un abrazo juntos"></div>
+  <div class="photo"><img src="foto4.jpg" alt="Un beso y una sonrisa"></div>
+  <div class="photo"><img src="foto5.jpg" alt="Nuestro aniversario"></div>
+  <div class="photo"><img src="foto6.jpg" alt="Un abrazo especial"></div>
+ </div>
+ <div class="upload-row">
+  <label class="upload-btn" for="galleryUpload"><span class="plus">+</span> Agregar fotos al álbum</label>
+  <input class="upload-input" id="galleryUpload" type="file" accept="image/*" multiple>
+ </div>
+ <p class="upload-note">Puedes elegir varias fotos desde la galería de tu teléfono. Se guardan en este navegador y dispositivo.</p>
+</section>
+
+<section>
+ <h2 class="section-title">Nuestra historia en fechas ❤️</h2>
+ <p class="intro">Tres fechas que forman parte de nuestro camino juntos.</p>
+ <div class="timeline">
+  <div class="timeline-item"><div class="timeline-date">02 · 05 · 2025</div><div><b>El comienzo de nosotros ❤️</b><br>El día en que empezó nuestra historia.</div></div>
+  <div class="timeline-item"><div class="timeline-date">07 · 06 · 2025</div><div><b>Nuestra primera cita y el comienzo oficial 💗</b><br>El día en que te pedí que fueras mi polola.</div></div>
+  <div class="timeline-item"><div class="timeline-date">26 · 07 · 2025</div><div><b>Tu cumpleaños 🎂</b><br>El día en que te adorné la pieza para hacerte sentir especial.</div></div>
+ </div>
+</section>
+
+<section>
+ <div class="miss-box">
+  <h2 class="section-title">Abre cuando me extrañes 🥺</h2>
+  <p class="intro">Si algún día me echas de menos, vuelve aquí. Quiero que tengas cerquita nuestros recuerdos.</p>
+  <button class="pill" onclick="document.getElementById('missContent').hidden=false">Abrir este abrazo ❤️</button>
+  <div id="missContent" hidden>
+   <p style="font-size:19px;line-height:1.7">Aunque no esté a tu lado en este momento, quiero que recuerdes que estoy contigo, que te amo y que siempre quiero que sigamos apoyándonos. Mira nuestras fotos y acuérdate de que todavía nos quedan muchísimos momentos por vivir. ❤️</p>
+   <div class="gallery" id="missGallery"></div>
+   <div class="upload-row">
+    <label class="upload-btn" for="missUpload"><span class="plus">+</span> Agregar recuerdos</label>
+    <input class="upload-input" id="missUpload" type="file" accept="image/*" multiple>
+   </div>
+  </div>
+  <p class="upload-note">Las fotos que agregues aquí también quedan guardadas en este navegador y dispositivo.</p>
+ </div>
+</section>
+
+<section>
+ <h2 class="section-title">6 razones por las que te amo</h2>
+ <p class="intro">Y podría escribir muchísimas más…</p>
+ <div class="reasons">
+  <div class="reason"><b>♡ 01</b>Por tu forma de ser y esa manera tan tuya de alegrarme el día.</div>
+  <div class="reason"><b>♡ 02</b>Por tu sonrisa, que siempre consigue sacarme otra a mí.</div>
+  <div class="reason"><b>♡ 03</b>Por cómo haces especiales hasta los momentos más simples.</div>
+  <div class="reason"><b>♡ 04</b>Por estar conmigo y dejarme compartir mi vida contigo.</div>
+  <div class="reason"><b>♡ 05</b>Por todos los recuerdos que hemos creado y los que vienen.</div>
+  <div class="reason"><b>♡ 06</b>Simplemente por ser tú: mi persona favorita.</div>
+ </div>
+</section>
+
+<section>
+ <div class="music">
+  <h2 class="section-title">Nuestra canción 🎵</h2>
+  <p>La canción elegida para nosotros es <b>“You” – Romeo Santos</b>. Para que suene dentro de la página, agrega un archivo MP3 llamado <b>cancion.mp3</b> junto a este archivo HTML, si tienes una copia que puedas usar.</p>
+  <audio controls>
+   <source src="cancion.mp3" type="audio/mpeg">
+   Tu navegador no puede reproducir este audio.
+  </audio>
+  <p><small>La música no parte automáticamente: ella puede tocar reproducir cuando quiera.</small></p>
+ </div>
+</section>
+
+<div class="final">
+ <div class="eyebrow">Para ti, hoy y siempre</div>
+ <h2>Feliz Navidad,<br>Mi Princesa ❤️</h2>
+ <p>Ojalá este sea uno de muchos diciembres compartidos.</p>
+ <button class="pill" onclick="showSurprise()">Toca aquí para una última sorpresa ✨</button>
+ <p id="surprise" hidden style="font-size:22px;color:#8e1c40;margin:24px auto;max-width:600px">Si pudiera pedir un deseo esta Navidad, sería seguir sumando momentos contigo. Te amo. ❤️</p>
+</div>
+<footer>Hecho con mucho amor · 02.05.2025</footer>
+
+<script>
+const start = new Date(2025, 4, 2, 0, 0, 0);
+function updateCounter(){
+ const diff=Math.max(0,Date.now()-start.getTime());
+ document.getElementById('days').textContent=Math.floor(diff/86400000).toLocaleString('es-CL');
+ document.getElementById('hours').textContent=Math.floor(diff/3600000)%24;
+ document.getElementById('minutes').textContent=Math.floor(diff/60000)%60;
+ document.getElementById('seconds').textContent=Math.floor(diff/1000)%60;
+}
+updateCounter();setInterval(updateCounter,1000);
+document.getElementById('openLetter').addEventListener('click',()=>{
+ document.getElementById('flap').style.transform='rotateX(180deg)';
+ document.getElementById('letter').classList.add('show');
+ document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'center'});
+});
+function showSurprise(){document.getElementById('surprise').hidden=false;for(let i=0;i<22;i++){let h=document.createElement('span');h.className='heart';h.textContent='♥';h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';h.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),6500)}}
+
+// Las fotos agregadas con el botón + se guardan en el almacenamiento local del navegador.
+const DB_NAME='miPrincesaFotos', STORE='fotos';
+function openPhotoDB(){
+ return new Promise((resolve,reject)=>{
+  const req=indexedDB.open(DB_NAME,1);
+  req.onupgradeneeded=()=>req.result.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});
+  req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);
+ });
+}
+async function savePhotos(files, album){
+ try{
+  const db=await openPhotoDB();
+  for(const file of files){
+   if(!file.type.startsWith('image/')) continue;
+   const data=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(file)});
+   await new Promise((res,rej)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).add({album,name:file.name,data});tx.oncomplete=res;tx.onerror=()=>rej(tx.error)});
+  }
+  db.close(); await renderSavedPhotos();
+ }catch(e){alert('No se pudieron guardar las fotos. Prueba con menos imágenes o archivos más livianos.');}
+}
+async function renderSavedPhotos(){
+ try{
+  const db=await openPhotoDB();
+  const rows=await new Promise((res,rej)=>{const tx=db.transaction(STORE,'readonly');const r=tx.objectStore(STORE).getAll();r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
+  db.close();
+  const gallery=document.querySelector('.gallery');
+  // Do not alter the six photos that came with the gift; append user-added images.
+  document.querySelectorAll('.gallery').forEach(el=>{el.querySelectorAll('[data-user-photo]').forEach(n=>n.remove())});
+  rows.forEach(row=>{
+   const target=row.album==='miss'?document.getElementById('missGallery'):gallery;
+   if(!target)return;
+   const card=document.createElement('div');card.className='user-photo';card.dataset.userPhoto='1';
+   const img=document.createElement('img');img.src=row.data;img.alt='Recuerdo agregado: '+row.name;card.appendChild(img);target.appendChild(card);
+  });
+ }catch(e){}
+}
+document.getElementById('galleryUpload').addEventListener('change',e=>savePhotos(e.target.files,'album'));
+document.getElementById('missUpload').addEventListener('change',e=>savePhotos(e.target.files,'miss'));
+renderSavedPhotos();
+
+</script>
+</body></html>

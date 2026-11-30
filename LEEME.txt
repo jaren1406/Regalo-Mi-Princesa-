@@ -1,0 +1,55 @@
+REGALO WEB - PARA MI PRINCESA ❤️
+
+ARCHIVOS
+- index.html: la página web completa. No necesita instalar nada.
+- cancion.mp3: agrega aquí tu canción (opcional).
+
+PERSONALIZAR ANTES DE PUBLICAR
+1. Abre index.html con un editor de texto (por ejemplo, Bloc de notas).
+2. Busca [TU NOMBRE] y reemplázalo por tu nombre.
+3. Edita el texto de la carta para que suene como tú.
+4. Para las fotos: en cada espacio de la galería, reemplaza el bloque <div class="photo">...</div>
+   por algo como:
+   <div class="photo"><img src="foto1.jpg" alt="Nuestro recuerdo"></div>
+   Las seis fotos que enviaste ya están incluidas como foto1.jpg a foto6.jpg en la misma carpeta que index.html.
+5. Pon tu canción en formato MP3 y nómbrala exactamente cancion.mp3.
+
+PUBLICAR GRATIS
+Opción sencilla: GitHub Pages
+1. Crea una cuenta gratuita en https://github.com/
+2. Crea un repositorio nuevo, por ejemplo: regalo-mi-princesa
+3. Sube index.html, cancion.mp3 (si la usarás) y tus fotos.
+4. En el repositorio entra a Settings > Pages.
+5. En "Build and deployment", selecciona "Deploy from a branch".
+6. Elige la rama main y la carpeta /(root), y guarda.
+7. Espera a que GitHub Pages publique el sitio. La URL tendrá un formato parecido a:
+   https://TU-USUARIO.github.io/regalo-mi-princesa/
+   (usa la URL exacta que GitHub te muestre).
+
+CREAR EL QR
+1. Cuando la página esté publicada, copia su URL pública.
+2. Abre https://www.qrcode-monkey.com/ o https://www.qr-code-generator.com/
+3. Elige URL, pega el enlace publicado y genera el QR.
+4. Descarga el QR como PNG e imprímelo o ponlo en una tarjeta.
+5. Antes de regalarlo, escanéalo desde otro teléfono para comprobar que abre la página.
+
+IMPORTANTE
+- La página es adaptable a celular y computador.
+- La música requiere que la persona toque reproducir; los navegadores suelen bloquear el autoplay.
+- No compartas información privada. Si el repositorio de GitHub es público, los archivos que subas
+  también serán públicos. La web no incluye formularios ni recopila datos.
+- El enlace y el QR definitivos solo se pueden crear después de publicar la página.
+
+
+PERSONALIZACIONES NUEVAS
+- La carta está personalizada con lo que contaste de Instagram, la playa y apoyarse mutuamente.
+- Se agregaron las fechas 02/05/2025, 07/06/2025 y 26/07/2025.
+- Se agregó el botón + en el álbum y en "Abre cuando me extrañes".
+- Las fotos elegidas desde esos botones se guardan en el navegador mediante almacenamiento local (IndexedDB).
+
+IMPORTANTE SOBRE EL BOTÓN +
+Las fotos que alguien agregue desde el botón + se guardan SOLO en ese navegador y teléfono.
+No se suben automáticamente a GitHub ni aparecen en el teléfono de la otra persona.
+Las seis fotos iniciales sí forman parte de los archivos publicados. Para que nuevas fotos
+agregadas por cualquiera de los dos se compartan entre teléfonos, habría que conectar un
+servicio de almacenamiento en línea con cuenta/configuración adicional.
